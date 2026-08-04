@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yeo Levi — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ============ EN-TÊTE / MENU ============ -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="logo">
+          <span class="logo-badge">Y</span>
+          <span class="logo-text">YEO LEVI PORTFOLIO.COM</span>
+        </a>
+
+        <nav class="main-nav" id="main-nav">
+          <a href="#top">Accueil</a>
+          <a href="#apropos">À propos</a>
+          <a href="#services">Mes Services</a>
+          <a href="#portfolio">Mes Projets</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ============ SECTION HERO ============ -->
+    <section class="hero page-section" id="top">
+      <span class="hero-bg-text" aria-hidden="true">PORTFOLIO</span>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">— Bienvenue à vous</p>
+          <h1>Bonjour, je suis <span class="accent">YEO LEVI</span></h1>
+          <h2>Développeur IA</h2>
+          <p class="hero-desc">
+            Je conçois et je développe des applications web et mobiles claires,
+            rapides et agréables à utiliser. Découvrez mon parcours et mes
+            projets.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#apropos" class="btn btn-primary">En savoir plus</a>
+
+            <div class="socials">
+              <a href="#" aria-label="Facebook">f</a>
+              <a href="#" aria-label="LinkedIn" class="active">in</a>
+              <a href="#" aria-label="Twitter">t</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="image-frame">
+            <img
+              src="votre-photo.jpg"
+              alt="Photo de Yeo Levi"
+              onerror="
+                this.style.display = 'none';
+                this.parentElement.classList.add('no-image');
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ À PROPOS ============ -->
+    <section class="section page-section" id="apropos">
+      <div class="container">
+        <p class="section-eyebrow">— À propos</p>
+        <h2 class="section-title">Qui je suis</h2>
+
+        <div class="about-content">
+          <p class="about-text">
+            Je suis <strong>YEO LEVI</strong>, Développeur IA passionné par la
+            conception de solutions numériques innovantes. Je conçois et
+            développe des sites web et des applications modernes, rapides et
+            intuitifs, en intégrant des solutions d'intelligence artificielle
+            lorsque celles-ci apportent une réelle valeur ajoutée. Curieux,
+            autonome, rigoureux et capable de travailler en équipe, je
+            m'investis dans la création d'expériences numériques performantes,
+            accessibles et centrées sur les besoins des utilisateurs.
+          </p>
+
+          <a
+            href="CV_Simplon.docx"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-secondary"
+          >
+            Voir le CV
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section alt page-section" id="services">
+      <div class="container">
+        <p class="section-eyebrow">— Mes Services</p>
+        <h2 class="section-title">Ce que je propose</h2>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">01</div>
+            <h3>Intégration d'IA dans vos applications</h3>
+            <p>
+              Ajout de fonctionnalités intelligentes (chatbots, recherche
+              intelligente, recommandations) à vos sites et applications
+              existants.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">02</div>
+            <h3>Développement web sur mesure</h3>
+            <p>
+              Conception de sites vitrines, portfolios et applications web
+              rapides, propres et faciles à maintenir.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">03</div>
+            <h3>Automatisation de tâches</h3>
+            <p>
+              Création de scripts et d'outils qui automatisent des tâches
+              répétitives pour vous faire gagner du temps.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">04</div>
+            <h3>Chatbots & assistants virtuels</h3>
+            <p>
+              Mise en place d'assistants conversationnels connectés à vos
+              données pour répondre aux questions de vos utilisateurs.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">05</div>
+            <h3>Analyse et traitement de données</h3>
+            <p>
+              Nettoyage, structuration et exploitation de vos données pour en
+              tirer des informations utiles.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO / PROJETS ============ -->
+    <section class="section page-section" id="portfolio">
+      <div class="container">
+        <p class="section-eyebrow">— Mes Projets</p>
+        <h2 class="section-title">Projets récents</h2>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-thumb" data-fallback="01">
+              <img
+                src="projet-1.png"
+                alt="Aperçu de WhatAPlant"
+                onerror="
+                  this.style.display = 'none';
+                  this.parentElement.classList.add('no-image');
+                "
+              />
+            </div>
+            <h3>WhatAPlant</h3>
+            <p>
+              Application mobile d'identification de plantes (React Native /
+              Expo), avec scan photo, chatbot IA et historique par
+              utilisateur.
+            </p>
+            <!-- Remplace href="#" par le lien de téléchargement de l'app -->
+            <a href="#" class="project-download">⬇ Télécharger</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb" data-fallback="02">
+              <img
+                src="projet-2.jpg"
+                alt="Aperçu d'IvoireGuide"
+                onerror="
+                  this.style.display = 'none';
+                  this.parentElement.classList.add('no-image');
+                "
+              />
+            </div>
+            <h3>IvoireGuide</h3>
+            <p>
+              Assistant touristique IA sur Telegram pour la Côte d'Ivoire, bâti
+              avec n8n : réponses vocales, images et lieux recommandés.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb" data-fallback="03">
+              <img
+                src="projet-3.png"
+                alt="Aperçu de Chat&Go"
+                onerror="
+                  this.style.display = 'none';
+                  this.parentElement.classList.add('no-image');
+                "
+              />
+            </div>
+            <h3>Chat&Go <em>(en cours)</em></h3>
+            <p>
+              Application mobile de mise en relation entre clients et
+              prestataires de services, avec authentification Firebase et
+              choix de métiers.
+            </p>
+            <!-- Remplace href="#" par le lien de téléchargement de l'app -->
+            <a href="#" class="project-download">⬇ Télécharger</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section page-section" id="contact">
+      <div class="container">
+        <p class="section-eyebrow">— Contact</p>
+        <h2 class="section-title">Discutons de votre projet</h2>
+
+        <div class="contact-grid">
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <label for="name">Nom</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Votre nom"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="vous@exemple.com"
+                required
+              />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Parlez-moi de votre projet"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              Envoyer le message
+            </button>
+            <p class="form-success" id="form-success" hidden>
+              Message envoyé. Merci, je reviens vers vous rapidement.
+            </p>
+          </form>
+
+          <div class="contact-info">
+            <p>
+              <strong>Email</strong><br />
+              <a href="mailto:yeolevi18@gmail.com">yeolevi18@gmail.com</a>
+            </p>
+            <p>
+              <strong>Téléphone</strong><br />
+              <a href="tel:+2250575665965">05 75 66 59 65</a>
+            </p>
+            <p><strong>Localisation</strong><br />Abidjan, Côte d'Ivoire</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 Yeo LEVI — Tous droits réservés</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
